@@ -62,7 +62,7 @@ Hi, i'm Nikhil Kailas Gambhir
     the core functionality of the Linux file system.
     Built entirely in C, with its own shell to interact with the 
     virtual environment.
-   🔗 
+   🔗 https://github.com/nikhilgambhirr/Customised-Virtual-File-System-CVFS-
 
 🔗 File Packer & Unpacker
 
@@ -72,15 +72,15 @@ Hi, i'm Nikhil Kailas Gambhir
     users can decrypt & extract the data.
     This project also features a Graphical User Interface for 
     user-friendly interaction.
-   🔗 
+   🔗 https://github.com/nikhilgambhirr/File-Packer-Unpacker
 
-🔗 Marvellous Study Tracker App
+🔗 Study Tracker App
 
   A console-based Java application to help students log, track, summarise, and export their study
   activity.
   It allows users to maintain daily study records, view summarised grouped data by subject,
   and export all logs as a CSV file for offline reference.
- 🔗 
+ 🔗 https://github.com/nikhilgambhirr/Study-Tracker-project
 
 🌐 Connect With Me
 
